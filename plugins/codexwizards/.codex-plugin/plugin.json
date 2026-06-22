@@ -1,0 +1,26 @@
+{
+  "name": "codexwizards",
+  "version": "0.1.0",
+  "description": "A Codex plugin for deliberate planning and same-workspace Codex thread collaboration.",
+  "author": {
+    "name": "Codex Wizards contributors"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Wizards",
+    "shortDescription": "Deliberate planning with Codex thread callbacks.",
+    "longDescription": "Codex Wizards adds wizard-mode, a lightweight workflow skill that helps Codex pause, infer intent, set goals when useful, and use same-workspace forked Codex threads that reuse completed context and report back in prose.",
+    "developerName": "Codex Wizards contributors",
+    "category": "Productivity",
+    "capabilities": [
+      "Planning",
+      "Thread orchestration",
+      "Workflow coordination"
+    ],
+    "defaultPrompt": [
+      "Use wizard mode to plan this.",
+      "Run a same-workspace thread review.",
+      "QA this with callback thread forks."
+    ]
+  }
+}

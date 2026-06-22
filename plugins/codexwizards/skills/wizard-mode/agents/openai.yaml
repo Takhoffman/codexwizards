@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wizard Mode"
+  short_description: "Plan deliberately with Codex thread forks."
+  default_prompt: "Use $wizard-mode to think this through before acting."

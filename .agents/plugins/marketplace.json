@@ -1,0 +1,20 @@
+{
+  "name": "codexwizards",
+  "interface": {
+    "displayName": "Codex Wizards"
+  },
+  "plugins": [
+    {
+      "name": "codexwizards",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codexwizards"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
