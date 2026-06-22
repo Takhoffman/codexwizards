@@ -14,18 +14,18 @@ Codex is often most useful when it can decide how to work, not just what to type
 - Use forked Codex threads when shared context matters: review, QA, simplification, or scoped fixes.
 - Have forks report back naturally, then clean themselves up when they are done.
 
-## Install Locally
+## Install
 
-From the repository root:
+Install directly from GitHub:
 
 ```bash
-codex plugin marketplace add .
+codex plugin marketplace add https://github.com/Takhoffman/codexwizards
 codex plugin add codexwizards@codexwizards
 ```
 
-After publishing, use the GitHub repository URL in place of `.`.
-
 Start a fresh Codex thread after installing so the skill metadata is available.
+
+If you are developing from a local checkout, run `codex plugin marketplace add .` from the repository root instead of the GitHub URL.
 
 ## Try It
 
